@@ -1,0 +1,12 @@
+[
+  {"query": "I forgot my login password and need to get back into my account", "expected_id": 1},
+  {"query": "Where do I download the tax invoice with GST for my last purchase?", "expected_id": 6},
+  {"query": "Can I get my order delivered today if I am inside Mangalore city?", "expected_id": 12},
+  {"query": "My brand new device arrived dead out of the box, how fast is replacement?", "expected_id": 19},
+  {"query": "Laptop display keeps blinking and flickering on and off", "expected_id": 22},
+  {"query": "Our office Brother printer says offline on Windows even though it is turned on", "expected_id": 28},
+  {"query": "Gigabit Ethernet cable is only connecting at 100 Mbps speed", "expected_id": 33},
+  {"query": "Why is my CP Plus security recorder making a non-stop beeping sound?", "expected_id": 36},
+  {"query": "Moving my Quick Heal antivirus subscription from an old laptop to a new computer", "expected_id": 42},
+  {"query": "Installed a brand new NVMe drive but it does not show up in My Computer", "expected_id": 48}
+]
