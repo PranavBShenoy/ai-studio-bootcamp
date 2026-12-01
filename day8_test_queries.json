@@ -1,0 +1,12 @@
+[
+  {"query": "How fast is replacement if a new device arrives dead out of the box?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 1},
+  {"query": "Are liquid spills and physical drops covered under standard warranty?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 2},
+  {"query": "Does accidental damage protection apply if not active on the serial?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 2},
+  {"query": "What is the credit limit and settlement period for a Tier A partner?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 1},
+  {"query": "What needs to be verified before issuing a B2B GST tax invoice?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 1},
+  {"query": "How long do refunds take after order cancellation or credit note?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 2},
+  {"query": "Why is a Gigabit Ethernet link running at 100 Mbps?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "What causes an NVR to beep continuously?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "What should I check when an IP camera shows offline on PoE?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "How do I export CCTV video clips onto a USB drive?", "expected_source": "network_cctv_sop.pdf", "expected_page": 2}
+]
