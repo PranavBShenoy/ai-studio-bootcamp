@@ -1,0 +1,12 @@
+[
+  {"query": "புதிய பொருள் வந்த உடனே வேலை செய்யவில்லை என்றால் எத்தனை நாளில் மாற்றலாம்?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 1},
+  {"query": "Liquid spill and physical drop warranty la varuma?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 2},
+  {"query": "Accidental damage protection serial la active illana claim panna mudiyuma?", "expected_source": "warranty_rma_policy.pdf", "expected_page": 2},
+  {"query": "Tier A partner ku credit limit evlo matrum settlement days ethanai?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 1},
+  {"query": "B2B GST tax invoice podurathukku munadi enna verify pannanum?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 1},
+  {"query": "Order cancel panna apram refund எத்தனை நாட்களில் வரும்?", "expected_source": "b2b_billing_credit_policy.pdf", "expected_page": 2},
+  {"query": "Gigabit Ethernet link ஏன் 100 Mbps speed-ல மட்டும் connect ஆகுது?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "NVR continuous beep sound vantha enna check pannanum?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "PoE switch la IP camera offline kaatina enna pakkanum?", "expected_source": "network_cctv_sop.pdf", "expected_page": 1},
+  {"query": "CCTV recording-ஐ USB pendrive-ல் எப்படி export செய்வது?", "expected_source": "network_cctv_sop.pdf", "expected_page": 2}
+]
