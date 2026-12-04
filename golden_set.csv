@@ -1,0 +1,31 @@
+id,question,ground_truth,expected_source,expected_page
+GS-01,What is the document name referenced in the source?,Shenoy Computers - B2B Billing & Dealer Credit SOP,b2b_billing_credit_policy.pdf,1
+GS-02,Which section is specified on page 1 of the document?,1. GST Invoicing & Payment Terms,b2b_billing_credit_policy.pdf,1
+GS-03,What is the subject category of the B2B billing SOP?,Billing & Dealer Credit,b2b_billing_credit_policy.pdf,1
+GS-04,What are the mandatory requirements for a B2B tax invoice under this policy?,A valid 15-character GSTIN and a billing address verified prior to dispatch.,b2b_billing_credit_policy.pdf,1
+GS-05,Which payment modes are accepted for B2B transactions according to the policy?,"UPI, NEFT/RTGS, corporate cards, and approved dealer credit terms.",b2b_billing_credit_policy.pdf,1
+GS-06,What is the credit limit and settlement cycle for a Tier A Partner?,"Credit limit up to Rs 5,00,000 with a Net 30 days settlement cycle.",b2b_billing_credit_policy.pdf,1
+GS-07,What is the monthly interest rate applied to Tier B Reseller accounts?,1.5% per month,b2b_billing_credit_policy.pdf,1
+GS-08,What is the maximum credit limit for a Tier B Reseller?,"Up to Rs 1,50,000",b2b_billing_credit_policy.pdf,1
+GS-09,What are the payment terms for Tier B Reseller invoices?,Net 15 days,b2b_billing_credit_policy.pdf,1
+GS-10,What is the maximum credit limit for Tier A Partners?,"Up to Rs 5,00,000",b2b_billing_credit_policy.pdf,1
+GS-11,What is the settlement cycle for Tier B Resellers?,Net 15 days,b2b_billing_credit_policy.pdf,1
+GS-12,What late fee percentage applies to both Tier A Partners and Tier B Resellers?,1.5% per month,b2b_billing_credit_policy.pdf,1
+GS-13,What is the full title of the document?,Shenoy Computers - B2B Billing & Dealer Credit SOP,b2b_billing_credit_policy.pdf,2
+GS-14,Which company name appears in the title?,Shenoy Computers,b2b_billing_credit_policy.pdf,2
+GS-15,What type of billing is referenced in the title?,B2B Billing,b2b_billing_credit_policy.pdf,2
+GS-16,What is required before approved order cancellations or return credit notes are issued?,Physical stock inspection at the warehouse.,b2b_billing_credit_policy.pdf,2
+GS-17,How long do bank and UPI refunds typically take to settle?,Within 3 to 5 working days.,b2b_billing_credit_policy.pdf,2
+GS-18,Which refund methods typically settle within 3 to 5 working days?,Bank and UPI refunds.,b2b_billing_credit_policy.pdf,2
+GS-19,Which company authored the Network & CCTV Field Guide?,Shenoy Computers,network_cctv_sop.pdf,1
+GS-20,"On page 1, section 1 titled 'Switch Ports, VLANs & Link Speeds', what topics are covered?","Switch Ports, VLANs & Link Speeds",network_cctv_sop.pdf,1
+GS-21,Does the guide address both network infrastructure and CCTV field operations?,"Yes, it is a combined Network & CCTV Field Guide for Shenoy Computers.",network_cctv_sop.pdf,1
+GS-22,What should be inspected first if a Gigabit link negotiates at 100 Mbps?,Cat5e/Cat6 patch cables and RJ45 termination,network_cctv_sop.pdf,1
+GS-23,What VLAN tagging standard do managed switches use for trunk uplinks?,802.1Q VLAN tags,network_cctv_sop.pdf,1
+GS-24,What is the escalation path when an IP camera is offline?,Verify switch & camera,network_cctv_sop.pdf,1
+GS-25,What is the title of the document referenced in the source excerpt?,Shenoy Computers - Network & CCTV Field Guide,network_cctv_sop.pdf,2
+GS-26,Which section header appears on page 2 of the source document?,2. Remote Viewing & Backup Export,network_cctv_sop.pdf,2
+GS-27,What is the subject category of the field guide mentioned in the excerpt?,Network & CCTV,network_cctv_sop.pdf,2
+GS-28,Which file system format must be used for the USB drive inserted into the NVR to export CCTV recordings for an incident?,FAT32-formatted,network_cctv_sop.pdf,2
+GS-29,"In the backup process, where is the camera channel and time range chosen?",Under Backup,network_cctv_sop.pdf,2
+GS-30,What action must be completed after exporting CCTV recordings for an incident before closing the ticket?,Verify playback,network_cctv_sop.pdf,2

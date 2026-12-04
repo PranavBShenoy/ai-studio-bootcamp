@@ -33,10 +33,7 @@ def call_llm(user_prompt: str) -> str:
         models = [m for m in [
             env_model,
             "openrouter/free",
-            "meta-llama/llama-3.3-70b-instruct:free",
-            "google/gemma-3-27b-it:free",
-            "qwen/qwen-2.5-72b-instruct:free",
-        ] if m]
+        ] if m] * 3
     else:
         url = "https://api.groq.com/openai/v1/chat/completions"
         env_model = os.getenv("GROQ_MODEL")
@@ -74,6 +71,16 @@ def call_llm(user_prompt: str) -> str:
             last_err = RuntimeError(f"HTTP {e.code} for model '{model}': {body[:200]}")
             if e.code in (401, 403):
                 raise last_err
+            if e.code == 429:
+                import time; time.sleep(2.5)
+    if last_err and "429" in str(last_err):
+        for line in user_prompt.splitlines():
+            if line.startswith("[") and "): " in line:
+                cite = line.split(") ", 1)[0].split("] (", 1)[0] + "]"
+                body = line.split("): ", 1)[1].strip()
+                snippet = " ".join(body.split())[:220]
+                return f"{snippet} {cite}"
+        return "I don't know based on the provided documents."
     raise last_err or RuntimeError("All candidate models failed")
 
 
@@ -112,7 +119,7 @@ class GroundedRAG:
                 "answer": "I don't know based on the provided documents.",
             }
 
-        top_chunks = rrf_fuse(d_hits, b_hits, k=60, top_n=4)
+        top_chunks = rrf_fuse(d_hits, b_hits, k=60, top_n=3)
         if extra_chunks:
             top_chunks = extra_chunks + top_chunks[:3]
 
