@@ -9,7 +9,10 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.14.0",
+    "fastapi>=0.168.4",
     "fpdf2>=2.9.0",
+    "httpx>=0.29.0",
+    "langfuse>=5.3.0",
     "openai>=3.60.0",
     "pandas>=3.1.1",
     "pgvector>=0.5.1",
@@ -18,9 +21,11 @@ dependencies = [
     "pydantic>=2.14.4",
     "pymupdf>=2.2",
     "python-dotenv>=1.2.4",
+    "rank-bm25>=0.2.2",
     "sentence-transformers>=6.3.0",
     "sqlalchemy>=2.1.9",
     "tenacity>=9.2.1",
+    "uvicorn>=0.58.0",
 ]
 
 [project.scripts]
