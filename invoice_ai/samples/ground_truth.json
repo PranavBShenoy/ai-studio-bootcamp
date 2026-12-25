@@ -1,0 +1,362 @@
+{
+  "INV-2026-001": {
+    "invoice_number": "INV-2026-001",
+    "date": "2026-12-01",
+    "vendor_name": "Shenoy Tech Suppliers #1",
+    "vendor_gstin": "29ABCDE1001F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 5000.0,
+        "line_total": 10000
+      }
+    ],
+    "taxable_value": 10000,
+    "gst_rate": 18,
+    "cgst": 900.0,
+    "sgst": 900.0,
+    "igst": 0.0,
+    "grand_total": 11800.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.98,
+    "note": ""
+  },
+  "INV-2026-002": {
+    "invoice_number": "INV-2026-002",
+    "date": "2026-12-02",
+    "vendor_name": "Apex Components #2",
+    "vendor_gstin": "29ABCDE1002F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 12500.0,
+        "line_total": 25000
+      }
+    ],
+    "taxable_value": 25000,
+    "gst_rate": 18,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 4500.0,
+    "grand_total": 29500.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.97,
+    "note": ""
+  },
+  "INV-2026-003": {
+    "invoice_number": "INV-2026-003",
+    "date": "2026-12-03",
+    "vendor_name": "Shenoy Tech Suppliers #3",
+    "vendor_gstin": "29ABCDE1003F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 4250.0,
+        "line_total": 8500
+      }
+    ],
+    "taxable_value": 8500,
+    "gst_rate": 12,
+    "cgst": 510.0,
+    "sgst": 510.0,
+    "igst": 0.0,
+    "grand_total": 9520.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.96,
+    "note": ""
+  },
+  "INV-2026-004": {
+    "invoice_number": "INV-2026-004",
+    "date": "2026-12-04",
+    "vendor_name": "Apex Components #4",
+    "vendor_gstin": "29ABCDE1004F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 21000.0,
+        "line_total": 42000
+      }
+    ],
+    "taxable_value": 42000,
+    "gst_rate": 18,
+    "cgst": 3780.0,
+    "sgst": 3780.0,
+    "igst": 0.0,
+    "grand_total": 49560.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.94,
+    "note": ""
+  },
+  "INV-2026-005": {
+    "invoice_number": "INV-2026-005",
+    "date": "2026-12-05",
+    "vendor_name": "Shenoy Tech Suppliers #5",
+    "vendor_gstin": "29ABCDE1005F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 7500.0,
+        "line_total": 15000
+      }
+    ],
+    "taxable_value": 15000,
+    "gst_rate": 5,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 750.0,
+    "grand_total": 15750.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.96,
+    "note": ""
+  },
+  "INV-2026-006": {
+    "invoice_number": "INV-2026-006",
+    "date": "2026-12-06",
+    "vendor_name": "Apex Components #6",
+    "vendor_gstin": "29ABCDE1006F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 15000.0,
+        "line_total": 30000
+      }
+    ],
+    "taxable_value": 30000,
+    "gst_rate": 18,
+    "cgst": 2700.0,
+    "sgst": 2700.0,
+    "igst": 0.0,
+    "grand_total": 35400.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.91,
+    "note": ""
+  },
+  "INV-2026-007": {
+    "invoice_number": "INV-2026-007",
+    "date": "2026-12-07",
+    "vendor_name": "Shenoy Tech Suppliers #7",
+    "vendor_gstin": "29ABCDE1007F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 6200.0,
+        "line_total": 12400
+      }
+    ],
+    "taxable_value": 12400,
+    "gst_rate": 12,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1488.0,
+    "grand_total": 13888.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.95,
+    "note": ""
+  },
+  "INV-2026-008": {
+    "invoice_number": "INV-2026-008",
+    "date": "2026-12-08",
+    "vendor_name": "Apex Components #8",
+    "vendor_gstin": "29ABCDE1008F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 25000.0,
+        "line_total": 50000
+      }
+    ],
+    "taxable_value": 50000,
+    "gst_rate": 18,
+    "cgst": 4500.0,
+    "sgst": 4500.0,
+    "igst": 0.0,
+    "grand_total": 59000.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.97,
+    "note": ""
+  },
+  "INV-2026-009": {
+    "invoice_number": "INV-2026-009",
+    "date": "2026-12-09",
+    "vendor_name": "Shenoy Tech Suppliers #9",
+    "vendor_gstin": "29ABCDE1009F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 9000.0,
+        "line_total": 18000
+      }
+    ],
+    "taxable_value": 18000,
+    "gst_rate": 18,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 3240.0,
+    "grand_total": 21240.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.58,
+    "note": ""
+  },
+  "INV-2026-010": {
+    "invoice_number": "INV-2026-010",
+    "date": "2026-12-10",
+    "vendor_name": "Apex Components #10",
+    "vendor_gstin": "29ABCDE1010F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 11000.0,
+        "line_total": 22000
+      }
+    ],
+    "taxable_value": 22000,
+    "gst_rate": 18,
+    "cgst": 1980.0,
+    "sgst": 1980.0,
+    "igst": 0.0,
+    "grand_total": 25960.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.96,
+    "note": ""
+  },
+  "INV-2026-011": {
+    "invoice_number": "INV-2026-011",
+    "date": "2026-12-11",
+    "vendor_name": "Shenoy Tech Suppliers #11",
+    "vendor_gstin": "29ABCDE1011F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 4500.0,
+        "line_total": 9000
+      }
+    ],
+    "taxable_value": 9000,
+    "gst_rate": 5,
+    "cgst": 225.0,
+    "sgst": 225.0,
+    "igst": 0.0,
+    "grand_total": 9450.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.95,
+    "note": ""
+  },
+  "INV-2026-012": {
+    "invoice_number": "INV-2026-012",
+    "date": "2026-12-12",
+    "vendor_name": "Apex Components #12",
+    "vendor_gstin": "29ABCDE1012F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 30000.0,
+        "line_total": 60000
+      }
+    ],
+    "taxable_value": 60000,
+    "gst_rate": 28,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 16800.0,
+    "grand_total": 76800.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.89,
+    "note": ""
+  },
+  "INV-2026-013": {
+    "invoice_number": "INV-2026-013",
+    "date": "2026-12-13",
+    "vendor_name": "Shenoy Tech Suppliers #13",
+    "vendor_gstin": "29ABCDE1013F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 7250.0,
+        "line_total": 14500
+      }
+    ],
+    "taxable_value": 14500,
+    "gst_rate": 12,
+    "cgst": 870.0,
+    "sgst": 870.0,
+    "igst": 0.0,
+    "grand_total": 16240.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.97,
+    "note": ""
+  },
+  "INV-2026-014": {
+    "invoice_number": "INV-2026-014",
+    "date": "2026-12-14",
+    "vendor_name": "Apex Components #14",
+    "vendor_gstin": "29ABCDE1014F1Z5",
+    "place_of_supply": "Maharashtra",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 16500.0,
+        "line_total": 33000
+      }
+    ],
+    "taxable_value": 33000,
+    "gst_rate": 18,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5940.0,
+    "grand_total": 38940.0,
+    "tax_type": "INTER",
+    "model_confidence": 0.98,
+    "note": ""
+  },
+  "INV-2026-015": {
+    "invoice_number": "INV-2026-015",
+    "date": "2026-12-15",
+    "vendor_name": "Shenoy Tech Suppliers #15",
+    "vendor_gstin": "29ABCDE1015F1Z5",
+    "place_of_supply": "Karnataka",
+    "items": [
+      {
+        "description": "IT Hardware Bundle",
+        "qty": 2,
+        "unit_price": 3750.0,
+        "line_total": 7500
+      }
+    ],
+    "taxable_value": 7500,
+    "gst_rate": 18,
+    "cgst": 675.0,
+    "sgst": 675.0,
+    "igst": 0.0,
+    "grand_total": 8850.0,
+    "tax_type": "INTRA",
+    "model_confidence": 0.96,
+    "note": ""
+  }
+}

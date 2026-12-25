@@ -1,0 +1,27 @@
+{
+  "invoice_number": "INV-2026-001",
+  "date": "2026-12-01",
+  "vendor_name": "Shenoy Tech Suppliers #1",
+  "vendor_gstin": "29ABCDE1001F1Z5",
+  "place_of_supply": "Karnataka",
+  "items": [
+    {
+      "description": "IT Hardware Bundle",
+      "qty": 2.0,
+      "unit_price": 5000.0,
+      "line_total": 10000.0
+    }
+  ],
+  "taxable_value": 10000.0,
+  "gst_rate": 18.0,
+  "cgst": 900.0,
+  "sgst": 900.0,
+  "igst": 0.0,
+  "grand_total": 11800.0,
+  "tax_type": "INTRA",
+  "model_confidence": 0.98,
+  "note": "",
+  "validation_errors": [],
+  "effective_confidence": 0.98,
+  "status": "AUTO_APPROVED"
+}
