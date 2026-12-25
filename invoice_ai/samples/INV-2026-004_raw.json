@@ -1,0 +1,24 @@
+{
+  "invoice_number": "INV-2026-004",
+  "date": "2026-12-04",
+  "vendor_name": "Apex Components #4",
+  "vendor_gstin": "29ABCDE1004F1Z5",
+  "place_of_supply": "Karnataka",
+  "items": [
+    {
+      "description": "IT Hardware Bundle",
+      "qty": 2,
+      "unit_price": 21000.0,
+      "line_total": 42250.0
+    }
+  ],
+  "taxable_value": 42000,
+  "gst_rate": 18,
+  "cgst": 3780.0,
+  "sgst": 3780.0,
+  "igst": 0.0,
+  "grand_total": 49560.0,
+  "tax_type": "INTRA",
+  "model_confidence": 0.94,
+  "note": "OCR misread line total digit"
+}
