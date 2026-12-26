@@ -1,0 +1,11 @@
+[
+  {
+    "ticket_id": "TKT-2001",
+    "customer_name": "Coastal IT Hub",
+    "issue_summary": "Motherboard DOA within 3 days of invoice; requesting RMA.",
+    "priority": "HIGH",
+    "category": "RMA",
+    "status": "OPEN",
+    "created_at": "2026-12-26T12:25:39.077891+00:00"
+  }
+]
