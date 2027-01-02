@@ -1,3 +1,4 @@
+import os
 import asyncio
 import json
 from datetime import datetime, timezone
@@ -7,6 +8,7 @@ from typing import Literal
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
+from frontend_api.langfuse_cost import log_llm_cost
 from pydantic import BaseModel
 
 app = FastAPI(title="AI Studio Bootcamp — Day 20 Streaming API")
@@ -84,6 +86,19 @@ def _build_answer(question: str) -> tuple[str, list[dict]]:
 @app.post("/ask")
 async def ask(req: AskRequest):
     answer, citations = _build_answer(req.question)
+    prompt_tokens = max(1, len(req.question) // 4)
+    completion_tokens = max(1, len(answer) // 4)
+    try:
+        log_llm_cost(
+            name="ask",
+            model=os.getenv("OPENROUTER_MODEL", "mock-grounded-answer"),
+            prompt=req.question,
+            output=answer,
+            prompt_tokens=prompt_tokens,
+            completion_tokens=completion_tokens,
+        )
+    except Exception as exc:
+        print(f"[langfuse] log_llm_cost skipped: {exc}")
     words = answer.split(" ")
 
     async def event_stream():
